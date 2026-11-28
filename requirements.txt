@@ -1,0 +1,6 @@
+openai>=1.40
+ddgs
+mediapipe
+opencv-python
+numpy
+# mini_emotion_ai.py (Colab đã có sẵn): tensorflow, pandas, matplotlib, scikit-learn
