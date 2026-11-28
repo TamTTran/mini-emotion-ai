@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+*.csv
+jobs_*.md
+output_labels/
